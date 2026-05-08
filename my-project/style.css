@@ -1,0 +1,7 @@
+header ul {
+    list-style-type: none;
+    display: flex;
+}
+header ul li {
+    padding-left: 10px;
+}
